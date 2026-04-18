@@ -1,0 +1,4 @@
+opencv-python
+sqlite3
+streamlit
+numpy
